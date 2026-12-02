@@ -3,35 +3,35 @@
     "id": 1,
     "name": "성심당 특산품",
     "description": "대전에 오면 꼭 사 가는 성심당의 얼굴",
-    "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_cat_special.png",
+    "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_cat_special.png",
     "breads": [
       {
         "id": 1,
         "name": "튀김소보로",
         "description": "소보로, 앙금빵, 도넛을 하나로 합친 1980년생 성심당 대표 빵. 한 개로 세 가지 맛을 즐길 수 있다.",
         "price": "1,700원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_tiso.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_tiso.png"
       },
       {
         "id": 2,
         "name": "튀소구마",
         "description": "튀김소보로 35주년을 기념해 태어난 동생 빵. 고구마 크림이 속을 가득 채우고 있다.",
         "price": "1,700원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_tisogoma.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_tisogoma.png"
       },
       {
         "id": 3,
         "name": "판타롱부추빵",
         "description": "싱싱한 부추를 계란샐러드, 햄과 함께 버무려 넣은 만두처럼 든든한 빵.",
         "price": "2,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_buchu.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_buchu.png"
       },
       {
         "id": 4,
         "name": "튀소세트",
         "description": "튀김소보로 6개를 상자에 담은 세트. 대전 여행 선물로 가장 많이 찾는 구성.",
         "price": "10,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_tiso_set.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_tiso_set.png"
       }
     ]
   },
@@ -39,49 +39,49 @@
     "id": 2,
     "name": "일반빵",
     "description": "매일 먹어도 질리지 않는 빵집 기본 빵",
-    "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_cat_bread.png",
+    "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_cat_bread.png",
     "breads": [
       {
         "id": 5,
         "name": "명란바게트",
         "description": "짭조름한 명란과 김가루를 올려 바삭하게 구운 바게트. 맥주 안주로도 인기가 많다.",
         "price": "3,800원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_myeongran.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_myeongran.png"
       },
       {
         "id": 6,
         "name": "토요빵",
         "description": "자색고구마와 쫀득한 타피오카가 들어간 빵. 2005년 어느 토요일에 처음 나와 이런 이름이 붙었다.",
         "price": "3,800원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_toyo.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_toyo.png"
       },
       {
         "id": 7,
         "name": "단팥빵",
         "description": "달콤한 통팥앙금 사이로 호두와 밤 알갱이가 씹히는 기본에 충실한 앙금빵.",
         "price": "1,700원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_danpat.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_danpat.png"
       },
       {
         "id": 8,
         "name": "해바라기",
         "description": "소시지에 칼집을 내 해바라기 꽃 모양으로 만든 추억의 야채 피자빵.",
         "price": "2,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_haebaragi.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_haebaragi.png"
       },
       {
         "id": 9,
         "name": "크림치즈화이트번",
         "description": "쫀득하고 하얀 번 속에 블루베리 크림과 알갱이가 들어 있어 상큼하게 즐기는 빵.",
         "price": "3,300원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_white_bun.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_white_bun.png"
       },
       {
         "id": 10,
         "name": "오징어먹물방망이",
         "description": "쫄깃한 먹물빵 안에 크림치즈와 연유크림을 채운 길쭉한 빵.",
         "price": "3,300원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_squid_ink.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_squid_ink.png"
       }
     ]
   },
@@ -89,35 +89,35 @@
     "id": 3,
     "name": "튀김빵",
     "description": "갓 튀겨 바삭한 도넛과 고로케",
-    "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_cat_fried.png",
+    "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_cat_fried.png",
     "breads": [
       {
         "id": 11,
         "name": "키다리트위스트",
         "description": "겹겹의 파이 반죽을 아홉 번 꼬아 튀긴 길쭉한 꽈배기.",
         "price": "3,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_kidari.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_kidari.png"
       },
       {
         "id": 12,
         "name": "빵도넛",
         "description": "설탕을 솔솔 뿌린 쫄깃한 도넛 속에 통팥앙금이 들어 있다.",
         "price": "1,700원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_donut.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_donut.png"
       },
       {
         "id": 13,
         "name": "야채고로게",
         "description": "1970년에 처음 선보인 성심당의 클래식 고로케. 바삭한 겉 안에 채소가 꽉 차 있다.",
         "price": "2,300원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_veg_croquette.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_veg_croquette.png"
       },
       {
         "id": 14,
         "name": "마라미고로게",
         "description": "마라샹궈를 넣고 튀긴 알싸한 고로케. 2023년 사내 제빵대회 우승 메뉴.",
         "price": "3,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_mala_croquette.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_mala_croquette.png"
       }
     ]
   },
@@ -125,42 +125,42 @@
     "id": 4,
     "name": "페스츄리",
     "description": "버터 향 가득, 겹겹이 바삭한 빵",
-    "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_cat_pastry.png",
+    "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_cat_pastry.png",
     "breads": [
       {
         "id": 15,
         "name": "보문산메아리",
         "description": "골드럼 시럽을 바른 페스츄리를 돌돌 말아 만든 빵. 2012년 대전역점 입점을 기념해 탄생했다.",
         "price": "6,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_meari.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_meari.png"
       },
       {
         "id": 16,
         "name": "작은메아리",
         "description": "캐러멜처럼 달콤하고 버터 풍미가 진한 한입 크기 페이스트리.",
         "price": "3,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_small_meari.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_small_meari.png"
       },
       {
         "id": 17,
         "name": "플레인크로와상",
         "description": "프랑스산 버터로 층을 낸 기본 크루아상. 아침 커피와 잘 어울린다.",
         "price": "2,800원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_plain_croissant.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_plain_croissant.png"
       },
       {
         "id": 18,
         "name": "아몬드크로와상",
         "description": "아몬드 크림을 듬뿍 채우고 슈거파우더를 뿌린 달콤 고소한 크루아상.",
         "price": "3,500원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_almond_croissant.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_almond_croissant.png"
       },
       {
         "id": 19,
         "name": "후렌치파이",
         "description": "243겹으로 결을 낸 나비 모양 파이에 딸기잼을 얇게 바른 페스츄리.",
         "price": "2,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_french_pie.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_french_pie.png"
       }
     ]
   },
@@ -168,42 +168,42 @@
     "id": 5,
     "name": "건강빵·식빵",
     "description": "천천히 발효한 담백한 식사빵",
-    "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_cat_healthy.png",
+    "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_cat_healthy.png",
     "breads": [
       {
         "id": 20,
         "name": "노아레즌",
         "description": "18시간 발효한 호밀 반죽에 호두와 건포도를 넣은 성심당의 대표 건강빵.",
         "price": "7,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_noa_raisin.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_noa_raisin.png"
       },
       {
         "id": 21,
         "name": "맷돌로갈은통밀빵",
         "description": "통밀과 유기농 밀가루를 반반 섞고 깨와 호두를 넣어 씹을수록 고소한 빵.",
         "price": "4,500원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_whole_wheat.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_whole_wheat.png"
       },
       {
         "id": 22,
         "name": "시월의무화과",
         "description": "무화과, 블루베리, 호두가 촘촘히 박혀 톡톡 터지는 식감이 즐거운 빵.",
         "price": "5,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_october_fig.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_october_fig.png"
       },
       {
         "id": 23,
         "name": "레드와인",
         "description": "레드와인 반죽에 호밀을 더해 묵직하고 와인 향이 진하게 퍼지는 빵.",
         "price": "4,500원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_red_wine.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_red_wine.png"
       },
       {
         "id": 24,
         "name": "모찌모찌식빵",
         "description": "유산균으로 발효한 반죽으로 만든 쫀득한 식빵. 결대로 찢어 먹는 것이 정석.",
         "price": "3,500원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_mochi.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_mochi.png"
       }
     ]
   },
@@ -211,42 +211,42 @@
     "id": 6,
     "name": "샌드위치",
     "description": "한 끼로 든든한 샌드위치",
-    "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_cat_sandwich.png",
+    "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_cat_sandwich.png",
     "breads": [
       {
         "id": 25,
         "name": "애플브리치즈",
         "description": "브리치즈와 새콤달콤한 사과를 함께 넣은 성심당 인기 1위 샌드위치.",
         "price": "9,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_apple_brie.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_apple_brie.png"
       },
       {
         "id": 26,
         "name": "잠봉뵈르",
         "description": "바삭한 바게트에 프렌치 버터와 잠봉햄을 두툼하게 넣은 고소 짭짤한 샌드위치.",
         "price": "8,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_jambon.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_jambon.png"
       },
       {
         "id": 27,
         "name": "이탈리안샌드위치",
         "description": "포카치아에 여러 가지 속재료와 어니언 크림치즈를 넣은 샌드위치.",
         "price": "7,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_italian.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_italian.png"
       },
       {
         "id": 28,
         "name": "카프레제샌드위치",
         "description": "토마토, 치즈, 바질을 넣어 담백하고 상큼하게 즐기는 샌드위치.",
         "price": "5,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_caprese.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_caprese.png"
       },
       {
         "id": 29,
         "name": "왕관샌드위치",
         "description": "바삭한 페이스트리 빵에 다양한 속재료를 가득 채운 프리미엄 샌드위치.",
         "price": "10,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_crown.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_crown.png"
       }
     ]
   },
@@ -254,35 +254,35 @@
     "id": 7,
     "name": "케이크",
     "description": "케익부띠끄의 생크림 케이크",
-    "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_cat_cake.png",
+    "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_cat_cake.png",
     "breads": [
       {
         "id": 30,
         "name": "순수생케익 2호",
         "description": "100% 우유 생크림과 부드러운 카스텔라 시트로 만든 기본 생크림 케이크.",
         "price": "30,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_sunsu_cake.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_sunsu_cake.png"
       },
       {
         "id": 31,
         "name": "시즌과일케이크 2호",
         "description": "바닐라 시트에 딸기퓨레를 바르고 제철 과일을 듬뿍 올린 생크림 케이크.",
         "price": "35,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_season_fruit.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_season_fruit.png"
       },
       {
         "id": 32,
         "name": "발레리나 4호",
         "description": "가로세로 24cm로 넓고 낮게 만든 제철 과일 생크림 케이크.",
         "price": "45,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_ballerina.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_ballerina.png"
       },
       {
         "id": 33,
         "name": "부띠끄과일동산 2호",
         "description": "과일로 화려하게 장식한 2단 생크림 케이크. 매장 방문으로만 구매할 수 있다.",
         "price": "48,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_fruit_garden.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_fruit_garden.png"
       }
     ]
   },
@@ -290,42 +290,42 @@
     "id": 8,
     "name": "선물·전통과자",
     "description": "선물하기 좋은 구움과자와 옛맛 간식",
-    "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_cat_gift.png",
+    "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_cat_gift.png",
     "breads": [
       {
         "id": 34,
         "name": "순수마들렌 2호",
         "description": "우유를 듬뿍 넣어 부드러운 마들렌 10개 세트. 부담 없는 선물로 인기.",
         "price": "12,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_madeleine.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_madeleine.png"
       },
       {
         "id": 35,
         "name": "마들파운드 2호",
         "description": "호두 파운드케이크와 순수마들렌 10개를 함께 담은 선물 세트.",
         "price": "30,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_madel_pound.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_madel_pound.png"
       },
       {
         "id": 36,
         "name": "부르스떡 (16개입)",
         "description": "국산 통팥과 찹쌀에 호두를 넣어 만든 떡. 네 가지 맛이 네 개씩 들어 있다.",
         "price": "35,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_bruce_tteok.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_bruce_tteok.png"
       },
       {
         "id": 37,
         "name": "성심 조청유과",
         "description": "설탕 대신 조청으로 버무려 은은하게 단맛을 낸 전통 유과.",
         "price": "12,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_yugwa.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_yugwa.png"
       },
       {
         "id": 38,
         "name": "옛맛식혜 (1.5L)",
         "description": "전통 방식 그대로 만들어 옛맛이 나는 달콤한 식혜.",
         "price": "7,000원",
-        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data-v2/main/img_sikhye.png"
+        "img_src": "https://raw.githubusercontent.com/namseoyoung/my-bakery-data/main/img_sikhye.png"
       }
     ]
   }
